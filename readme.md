@@ -85,22 +85,22 @@ Select branch: main and folder: / (root) then click Save
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="YOUR_EMAIL_LINK" target="_blank">
+<a href="avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
-<a href="YOUR_LINKEDIN_LINK" target="_blank">
+<a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/linkedin.png" alt="LinkedIn" height="35" width="35" />
 </a>
-<a href="YOUR_DISCORD_LINK" target="_blank">
+<a href="https://discord.com/users/avijitbwas" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/discord.png" alt="Discord" height="35" width="35" />
 </a>
-<a href="YOUR_X_LINK" target="_blank">
+<a href="https://x.com/avijitbwas" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/x.png" alt="X" height="35" width="35" />
 </a>
-<a href="YOUR_INSTAGRAM_LINK" target="_blank">
+<a href="https://www.instagram.com/avijitbwas" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/instagram.png" alt="Instagram" height="35" width="35" />
 </a>
-<a href="YOUR_FACEBOOK_LINK" target="_blank">
+<a href="https://www.facebook.com/avijitbwas" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/facebook.png" alt="Facebook" height="35" width="35" />
 </a>
 </p>
