@@ -1,23 +1,23 @@
 # AB Architects | Landing Page Website
 
-[🔗 Live Demo](https://avijitbwas.github.io/ab-architects)
+[Live Demo](https://avijitbwas.github.io/ab-architects)
 
 **AB Architects** is a sleek and minimal **landing page** representing a professional architecture team. Designed using just **HTML** and **CSS**, this page is fully responsive and tailored to highlight architectural expertise and services.
 
 ---
 
-## ✨ Features
+## Features
 
-- ✅ Responsive layout for all devices (mobile, tablet, desktop)
-- ✅ Clean and modern aesthetic
-- ✅ Hero section with call to action
-- ✅ Team and project showcase sections
-- ✅ No frameworks written entirely in HTML & CSS
-- ✅ Lightweight and fast-loading
+- Responsive layout for all devices (mobile, tablet, desktop)
+- Clean and modern aesthetic
+- Hero section with call to action
+- Team and project showcase sections
+- No frameworks, written entirely in HTML & CSS
+- Lightweight and fast-loading
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology   | Role                     |
 | ------------ | ------------------------ |
@@ -27,7 +27,7 @@
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 ab-architects/
@@ -44,48 +44,55 @@ ab-architects/
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-### 🖼️ Hero Section
+### Hero Section
 
 ![Hero](./preview/hero.png)
 
-### 🖼️ Team Showcase
+### Team Showcase
 
 ![Team](./preview/team-preview.png)
 
-### 🖼️ Preview
+### Preview
 
 ![Preview](./preview/preview.png)
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 1. **Clone the repository**
    ```bash
-   https://github.com/avijitbwas/ab-architects.git
+   git clone https://github.com/avijitbwas/ab-architects.git
    cd ab-architects
    ```
+2. **Open the project**
 
-🌐 Deployment
+   Open `index.html` in your browser.
+
+---
+
+## Deployment
+
 This project is deployed using GitHub Pages.
 
-Deploy in 3 steps:
-Push the project to GitHub
+### Deploy in 3 steps:
 
-Go to Settings > Pages
+1. Push the project to GitHub
+2. Go to **Settings > Pages**
+3. Select branch `main` and folder `/ (root)`, then click **Save**
 
-Select branch: main and folder: / (root) then click Save
+---
 
-# 👤 Author
+# 👤Author
 
 # Avijit Biswas
 
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
